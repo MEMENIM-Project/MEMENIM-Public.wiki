@@ -2,5 +2,9 @@
 
 ## Projects
 
-- [MEMENIM](/MEMENIM-Project/Memenim/wiki)
-- [MEMENIM.Core](/MEMENIM-Project/Memenim-Core/wiki)
+- Repository
+  - [MEMENIM](/MEMENIM-Project/Memenim)
+  - [MEMENIM.Core](/MEMENIM-Project/Memenim-Core)
+- Wiki
+  - [MEMENIM](/MEMENIM-Project/Memenim/wiki)
+  - [MEMENIM.Core](/MEMENIM-Project/Memenim-Core/wiki)
